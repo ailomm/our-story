@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Наша история</title>
+  <meta name="theme-color" content="#141211">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Great+Vibes&family=Oranienbaum&family=IBM+Plex+Mono:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">К содержимому</a>
+
+  <header class="bar" id="bar" hidden>
+    <a class="bar__home" href="#/map" aria-label="Карта глав">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20z M9 4v13.5 M15 6.5V20"/></svg>
+      <span>Карта</span>
+    </a>
+    <span class="bar__title" id="barTitle"></span>
+    <button class="bar__menu" id="menuBtn" aria-expanded="false" aria-controls="menu">
+      <span>Комнаты</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+    </button>
+  </header>
+
+  <nav class="menu" id="menu" aria-label="Меню" hidden>
+    <div class="menu__inner">
+      <p class="label">Меню</p>
+      <ul>
+        <li><a href="#/map"><span class="menu__n">00</span>Карта нашей истории</a></li>
+        <li><a href="#/room/music"><span class="menu__n">01</span>Саундтрек глав</a></li>
+        <li><a href="#/room/places"><span class="menu__n">02</span>Наши места</a></li>
+        <li><a href="#/final" id="menuFinal"><span class="menu__n">03</span>Финал <small class="menu__lock" id="menuFinalLock">закрыт</small></a></li>
+      </ul>
+      <button class="link-btn" id="resetBtn">начать заново</button>
+      <button class="menu__close" id="menuClose" aria-label="Закрыть меню">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <main id="main" tabindex="-1"></main>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Фотография">
+    <img id="lbImg" alt="">
+    <p class="lightbox__cap label" id="lbCap"></p>
+    <button class="lightbox__btn lightbox__prev" id="lbPrev" aria-label="Предыдущее фото"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="lightbox__btn lightbox__next" id="lbNext" aria-label="Следующее фото"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    <button class="lightbox__btn lightbox__close" id="lbClose" aria-label="Закрыть"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </dialog>
+
+  <div class="np" id="np" hidden>
+    <button class="np__btn" id="npBtn" aria-label="Включить музыку"></button>
+    <span class="np__title" id="npTitle"></span>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <script src="js/content.js"></script>
+  <script src="js/dnipro-map.js"></script>
+  <script src="js/sky.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
