@@ -221,6 +221,9 @@ window.STORY = {
         ],
         counter: ["зафиксировано", "3", "на самом деле", "∞"],
       },
+      videos: [
+        { src: "assets/video/c5-v2.mp4", poster: "assets/video/c5-v2.webp", caption: "Парк Зелёный Гай, 2021" },
+      ],
       riddle: {
         type: "crossword",
         title: "Кроссворд",
@@ -299,6 +302,7 @@ window.STORY = {
       ],
       videos: [
         { src: "assets/video/c4-v1.mp4", poster: "assets/video/c4-v1.webp", caption: "Ремонт в процессе" },
+        { src: "assets/video/c5-v1.mp4", poster: "assets/video/c5-v1.webp", caption: "День рождения Сани, 2023 — танцуем" },
       ],
       riddle: {
         type: "text",
