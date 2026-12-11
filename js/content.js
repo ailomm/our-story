@@ -168,8 +168,6 @@ window.STORY = {
       videos: [
         { src: "assets/video/c2-v1.mp4", poster: "assets/video/c2-v1.webp", caption: "Апрель 2019" },
         { src: "assets/video/c2-v2.mp4", poster: "assets/video/c2-v2.webp", caption: "Июль 2019" },
-        { src: "assets/video/c5-v1.mp4", poster: "assets/video/c5-v1.webp", caption: "День рождения Сани — танцуем" },
-        { src: "assets/video/c5-v2.mp4", poster: "assets/video/c5-v2.webp", caption: "Парк Зелёный Гай" },
       ],
       riddle: {
         type: "rebus",
